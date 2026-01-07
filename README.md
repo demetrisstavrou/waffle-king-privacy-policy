@@ -65,3 +65,9 @@ This Privacy Policy may be updated from time to time. Any changes will be reflec
 If you have any questions about this Privacy Policy, please contact:
 
 Email: demetrisstavrou@gmail.com
+
+## 9. Account deletion
+
+Users may request deletion of their account and associated data by emailing
+support@yourdomain.com with the subject “Delete my Waffle King account”.
+Requests are processed within X days.
